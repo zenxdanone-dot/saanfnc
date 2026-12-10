@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "سكن shaded phantom",
+    "cat": "أسلحة",
+    "img": "https://placehold.co/400x300/12141c/00ff9d?text=Skin+1",
+    "desc": "سند بندقية phantom بمظهر داكن ومتوهج.",
+    "size": "12 ميجابايت",
+    "ver": "OB55",
+    "download": "https://example.com/downloads/shaded-phantom.zip",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "قناع الجليد للشخصية",
+    "cat": "شخصيات",
+    "img": "https://placehold.co/400x300/12141c/9d00ff?text=Skin+2",
+    "desc": "قناع شخصية بتصميم ثلجي شتوي.",
+    "size": "8 ميجابايت",
+    "ver": "OB55",
+    "download": "https://example.com/downloads/ice-mask.zip",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "حقيبة الظلام",
+    "cat": "حقائب",
+    "img": "https://placehold.co/400x300/12141c/ff9d00?text=Skin+3",
+    "desc": "حقيبة ظهر باللون الأسود مع effets سحبية.",
+    "size": "5 ميجابايت",
+    "ver": "OB55",
+    "download": "https://example.com/downloads/dark-bag.zip",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "name": "رقصة القمر",
+    "cat": "تعبيرات",
+    "img": "https://placehold.co/400x300/12141c/00ff9d?text=Skin+4",
+    "desc": "تعبير رقصة قمرية نادرة.",
+    "size": "3 ميجابايت",
+    "ver": "OB55",
+    "download": "https://example.com/downloads/moon-dance.zip",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "سكن ice sniper",
+    "cat": "أسلحة",
+    "img": "https://placehold.co/400x300/12141c/aaa?text=Skin+5",
+    "desc": "بندقية قناص بمظهر جليدي.",
+    "size": "15 ميجابايت",
+    "ver": "OB55",
+    "download": "https://example.com/downloads/ice-sniper.zip",
+    "featured": true
+  }
+]

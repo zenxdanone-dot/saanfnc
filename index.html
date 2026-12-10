@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>saadfnc-skin — مودات فري فاير</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">saadfnc-skin</div>
+  <div class="search-wrap">
+    <input type="text" id="search" placeholder="ابحث عن مود...">
+  </div>
+  <a href="admin.html" class="btn-login">لوحة التحكم</a>
+</header>
+
+<nav class="categories" id="cats">
+  <button class="cat-btn active" data-cat="الكل">الكل</button>
+  <button class="cat-btn" data-cat="أسلحة">أسلحة</button>
+  <button class="cat-btn" data-cat="شخصيات">شخصيات</button>
+  <button class="cat-btn" data-cat="حقائب">حقائب</button>
+  <button class="cat-btn" data-cat="تعبيرات">تعبيرات</button>
+</nav>
+
+<main class="grid" id="grid"></main>
+
+<template id="modTpl">
+  <article class="card" data-id="{{id}}" data-cat="{{cat}}">
+    <div class="thumb"><img src="{{img}}" alt="{{name}}"></div>
+    <div class="card-body">
+      <h3>{{name}}</h3>
+      <span class="cat-tag">{{cat}}</span>
+      <p class="desc">{{desc}}</p>
+      <div class="meta"><span>الحجم: {{size}}</span> <span>الإصدار: {{ver}}</span></div>
+      <button class="pick">تحميل المود</button>
+    </div>
+  </article>
+</template>
+
+<footer>
+  <p>saadfnc-skin — التعديل يظهر لك أنت فقط على جهازك. السيرفر واللاعبين الآخرين لا يرون التغيير.</p>
+  <p>حقوق النشر محفوظة — saadfnc-skin</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
